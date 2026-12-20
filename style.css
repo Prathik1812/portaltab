@@ -1,0 +1,20 @@
+:root{--red:#dc0a3c;--cream:#f2ebe1;--ink:#1d0f12}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--cream);color:var(--red);font:700 12px/1.3 "Arial Narrow","Helvetica Neue",Arial,sans-serif;text-transform:uppercase;letter-spacing:.04em}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab;z-index:5}
+.bg{position:fixed;inset:0;display:grid;place-items:center;align-content:center;pointer-events:none;z-index:0}
+.kanji{font:900 clamp(40px,8vw,90px) serif;color:var(--red);opacity:.9}
+.word{font:900 clamp(80px,24vw,340px)/.8 "Arial Black",Impact,sans-serif;color:rgba(220,10,60,.1);letter-spacing:-.03em}
+.frame{position:fixed;inset:46px 38px 64px;border:1px solid var(--red);border-radius:6px;pointer-events:none;z-index:1}
+.frame::after{content:"";position:absolute;inset:5px;border:1px solid rgba(220,10,60,.45);border-radius:4px}
+.top{position:fixed;top:0;left:0;right:0;height:32px;background:var(--red);color:var(--cream);display:flex;justify-content:space-between;align-items:center;padding:0 22px;font:900 13px "Arial Black",Impact,sans-serif;z-index:2}
+.rail{position:fixed;top:32px;bottom:0;width:30px;display:flex;justify-content:space-between;align-items:center;writing-mode:vertical-rl;font-size:9px;letter-spacing:.14em;padding:50px 0;z-index:2;pointer-events:none}
+.rail.l{left:0;transform:rotate(180deg)}.rail.r{right:0}
+.edge{position:fixed;width:12px;top:0;height:0;opacity:0;transition:opacity .25s;z-index:3;pointer-events:none;background:var(--red);box-shadow:0 0 22px 8px rgba(220,10,60,.65)}
+.edge.l{left:0}.edge.r{right:0}.edge.on{opacity:1}
+.bar{position:fixed;left:0;right:0;bottom:0;height:56px;display:flex;align-items:center;gap:16px;padding:0 44px;z-index:6}
+.bar p{margin:0;font-size:10px;opacity:.8}
+button{font:900 12px "Arial Black",Impact,sans-serif;text-transform:uppercase;letter-spacing:.06em;background:var(--red);color:var(--cream);border:0;border-radius:0;padding:10px 18px;cursor:pointer;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
+button:hover{background:var(--ink)}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media (max-width:560px){.bar p{display:none}.top{font-size:10px;padding:0 10px}}

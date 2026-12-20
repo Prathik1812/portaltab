@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PortalTab (2-Window Edition)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span class="kanji">門</span><span class="word">PORTAL</span></div>
+<div class="frame" aria-hidden="true"></div>
+
+<header class="top">
+<span id="hudId">WINDOW —</span>
+<span id="hudStatus" role="status" aria-live="polite">SEARCHING…</span>
+<span id="hudPortals">PORTALS L ✕ · R ✕</span>
+</header>
+<aside class="rail l" aria-hidden="true"><span>01 / 05</span><span>CROSS-WINDOW PHYSICS</span></aside>
+<aside class="rail r" aria-hidden="true"><span>PORTALTAB</span><span>01 / 05</span></aside>
+
+<div id="edgeL" class="edge l" aria-hidden="true"></div>
+<div id="edgeR" class="edge r" aria-hidden="true"></div>
+
+<canvas id="c" aria-label="Physics playfield. Drag the ball and release to flick it."></canvas>
+
+<footer class="bar">
+<button id="reset" type="button">Reset / Spawn Ball</button>
+<p>Open this page in two windows, side by side. Flick the ball toward the glowing edge.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
