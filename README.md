@@ -22,7 +22,7 @@ Pure HTML/CSS/JS. Cross-window physics handoff over `BroadcastChannel`.
 
 ![Peer closed: edge back to a solid wall](screenshots/3-peer-closed-solid-wall.png)
 
-Live site: _add link after deploying_
+Live site: https://portaltab-seven.vercel.app/
 
 ## How it works
 - `getWindowBounds()` broadcasts `{x, y + chromeOffsetY, width, height}` every 400 ms (heartbeat), on resize, and when the window moves.
